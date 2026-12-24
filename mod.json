@@ -1,0 +1,22 @@
+{
+ "id": "usbmulti-dt",
+ "version": "0.1",
+ "license": "GPL-2.0-or-later",
+ "title": "USB MULTI",
+ "category": "USB",
+ "author": "Robbie (LOSTLVLS)",
+ "description": "Digitakt mk1: USB AUDIO/MIDI sends 12 channels to the computer instead of 2, class compliant (USB Audio Class 2.0), no Overbridge: 1-2 the main mix, 3-10 tracks 1-8, 11-12 the audio inputs, as Overbridge has them. Audio from the computer stays stereo. Set SETTINGS > SYSTEM > USB CONFIG to USB AUDIO/MIDI.",
+ "device": "digitakt-mk1",
+ "os": "1.54",
+ "sources": ["usbmulti.c"],
+ "cflags": ["-O2"],
+ "sites": [
+  {"addr": "0x402523db", "stock": "1124020502060001020000000000000000", "op": "bytes", "new": "11240205020600010c0000000000000000"},
+  {"addr": "0x40252466", "stock": "10240106000101000000020000000000", "op": "bytes", "new": "102401060001010000000c0000000000"},
+  {"addr": "0x4025247c", "stock": "07058325380001", "op": "bytes", "new": "07058325500101"},
+  {"addr": "0x40004344", "stock": "203c40380000", "op": "bytes", "kind": "code", "new": "203c41500000"},
+  {"addr": "0x40003d90", "stock": "4fefffe47001", "op": "jmp", "target": "um_start"},
+  {"addr": "0x40003f5e", "stock": "4fefffe048d73c3c", "op": "jmp", "target": "um_write"}
+ ],
+ "exports": ["um_start", "um_write"]
+}

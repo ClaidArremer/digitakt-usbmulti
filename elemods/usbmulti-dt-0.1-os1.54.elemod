@@ -1,0 +1,291 @@
+{
+ "elemod": 2,
+ "id": "usbmulti-dt",
+ "version": "0.1",
+ "title": "USB MULTI",
+ "description": "Digitakt mk1: USB AUDIO/MIDI sends 12 channels to the computer instead of 2, class compliant (USB Audio Class 2.0), no Overbridge: 1-2 the main mix, 3-10 tracks 1-8, 11-12 the audio inputs, as Overbridge has them. Audio from the computer stays stereo. Set SETTINGS > SYSTEM > USB CONFIG to USB AUDIO/MIDI.",
+ "category": "USB",
+ "author": "Robbie (LOSTLVLS)",
+ "license": "GPL-2.0-or-later",
+ "target": {
+  "device": "digitakt-mk1",
+  "product": "Digitakt mk1",
+  "os": "1.54",
+  "syx_sha256": "f78ba80fa7b1da5fb0e1ff61ad61e9e71aafe79f4364fc49679f3651353e3cf6",
+  "section3_sha256": "5c58bf9e3949ef09977c5fc007a61e8d026931f67f1621238379dfb8ee4d31a2",
+  "section3_len": 2479680
+ },
+ "sections": {
+  ".run": {
+   "align": 4,
+   "len": 964,
+   "parts": [
+    [
+     "stock",
+     "0x40004ea6",
+     8
+    ],
+    [
+     "hex",
+     "043c2a2f0018"
+    ],
+    [
+     "stock",
+     "0x40003d9e",
+     20
+    ],
+    [
+     "hex",
+     "4eb9400039242439406100f491c82440701ab0826d0420425288203c000001504c00280023c8406100f448780120280206828000aa800282fffff000068480009a802f04"
+    ],
+    [
+     "stock",
+     "0x40003692",
+     8
+    ],
+    [
+     "hex",
+     "2544"
+    ],
+    [
+     "stock",
+     "0x40005174",
+     8
+    ],
+    [
+     "hex",
+     "203c0120"
+    ],
+    [
+     "stock",
+     "0x40004cbe",
+     8
+    ],
+    [
+     "hex",
+     "00000120254000202542000c4a836730"
+    ],
+    [
+     "stock",
+     "0x40003e36",
+     10
+    ],
+    [
+     "hex",
+     "4eb940005cd45283508f700bb0836600ff7423c540610110"
+    ],
+    [
+     "stock",
+     "0x4000530c",
+     8
+    ],
+    [
+     "hex",
+     "4ef940003cf0203c40003c6276012540"
+    ],
+    [
+     "stock",
+     "0x400032ca",
+     14
+    ],
+    [
+     "hex",
+     "508f6000ff424fefffe820394061013c48d7047c2a2f00204a80670001782039406101244a80672842b940610124700642b9406100d872ff"
+    ],
+    [
+     "stock",
+     "0x40003f8c",
+     12
+    ],
+    [
+     "hex",
+     "23c1"
+    ],
+    [
+     "stock",
+     "0x40003f9a",
+     16
+    ],
+    [
+     "hex",
+     "4a806f0001442800ba806d0001f290849a8423c0406101184a856f0001222439406100d82639401f599c9682ba836c0226054a82670a2039406100cc4a80662e2039406100f47c1abc806d00014e22002c3c000001504c060800528123c1406100f4068080009a8023c0406100cc7c304c0268002239406100cc2039406101382046d1c14a806600013470304c030800"
+    ],
+    [
+     "stock",
+     "0x400f94b4",
+     8
+    ],
+    [
+     "hex",
+     "8514508fd48323c2406100d82039401f599cd8839a83b4806600ff664eb94000392472304c0128002239406100cc20402001"
+    ],
+    [
+     "stock",
+     "0x400031d0",
+     12
+    ],
+    [
+     "hex",
+     "42a8002421410008214200202140000c"
+    ],
+    [
+     "stock",
+     "0x400055c8",
+     14
+    ],
+    [
+     "hex",
+     "2f08"
+    ],
+    [
+     "stock",
+     "0x400032ce",
+     10
+    ],
+    [
+     "stock",
+     "0x400040ca",
+     8
+    ],
+    [
+     "hex",
+     "207c406100d02010538020804a806f3a2039401f5994207c406100d42210d08122004241484171c023c1401f599c20804a856e00fee2"
+    ],
+    [
+     "stock",
+     "0x4001113c",
+     10
+    ],
+    [
+     "hex",
+     "42844a856e00fed060ec247c401f599820122c3c000004002f3c401f59942f004eb940003960508f207c406100d4248023c6406100d02039401f59942210d08122004241484171c023c1401f599c2080609e2c3c0000015042814c06080023c1406100f4068080009a8023c0406100cc6000feb47c304c0468004a836f4872309c884c031800d28843f06800d3fc80002160201102c020c0b2886700feb843f06800d3fc80002160201102c020c0b28866d66000fea0280590849a8423c0406101186000fe0cd48323c2406100d82039401f599cd8839a83b4806600fdfa4eb94000392472304c0128002239406100cc20402001"
+    ],
+    [
+     "stock",
+     "0x400031d0",
+     12
+    ],
+    [
+     "hex",
+     "42a8002421410008214200202140000c"
+    ],
+    [
+     "stock",
+     "0x400055c8",
+     14
+    ],
+    [
+     "hex",
+     "2f08"
+    ],
+    [
+     "stock",
+     "0x400032ce",
+     10
+    ],
+    [
+     "stock",
+     "0x400040ca",
+     8
+    ],
+    [
+     "hex",
+     "207c406100d02010538020804a806e00fe8e6000fec40000"
+    ]
+   ]
+  }
+ },
+ "symbols": {
+  "um_write": [
+   ".run",
+   226
+  ],
+  "um_start": [
+   ".run",
+   0
+  ]
+ },
+ "exports": [
+  "um_start",
+  "um_write"
+ ],
+ "imports": [],
+ "weak": [],
+ "relocs": [],
+ "sites": [
+  {
+   "addr": "0x402523db",
+   "len": 17,
+   "stock_sha256": "282af38fba722981320e86087aaf7634d93d935c3b85f97ed55de84c3d4b014c",
+   "new": "11240205020600010c0000000000000000",
+   "kind": "data",
+   "relocs": []
+  },
+  {
+   "addr": "0x40252466",
+   "len": 16,
+   "stock_sha256": "a5de2ae3041caa226c7439fcd2eee93baa890079884f7a66008a3709d2f8425d",
+   "new": "102401060001010000000c0000000000",
+   "kind": "data",
+   "relocs": []
+  },
+  {
+   "addr": "0x4025247c",
+   "len": 7,
+   "stock_sha256": "645e0093f34411b325d132e33690c06400bd8ed8b561d207e7bf9a3354557542",
+   "new": "07058325500101",
+   "kind": "data",
+   "relocs": []
+  },
+  {
+   "addr": "0x40004344",
+   "len": 6,
+   "stock_sha256": "4ccb73ab1a83a4b42f5e2f068f076ebc531a5e7abfefff1b8d279e2dcbacdcbd",
+   "new": "203c41500000",
+   "kind": "code",
+   "relocs": []
+  },
+  {
+   "addr": "0x40003d90",
+   "len": 6,
+   "stock_sha256": "0b59008dc44d41601fcbbee98e2523bb417f193a3d6f0f420cd66bc40f2a410f",
+   "new": "4ef900000000",
+   "kind": "code",
+   "relocs": [
+    [
+     2,
+     "abs32",
+     "sym:um_start",
+     0
+    ]
+   ]
+  },
+  {
+   "addr": "0x40003f5e",
+   "len": 8,
+   "stock_sha256": "b0383f75776ce3ba0fbb6f70d027e6d78b8f57714fed666bfa037d7c6eb563e1",
+   "new": "4ef9000000004e71",
+   "kind": "code",
+   "relocs": [
+    [
+     2,
+     "abs32",
+     "sym:um_write",
+     0
+    ]
+   ]
+  }
+ ],
+ "collections": {},
+ "contribute": [],
+ "copied": [],
+ "resources": {},
+ "requires": [],
+ "conflicts": [],
+ "build": {
+  "sources": {
+   "usbmulti.c": "ef48fbecf1e47bca1055e6d9d14a1ae58e6bdbc51b8e0d247f4cb35508ebf274"
+  }
+ },
+ "signature": null
+}
